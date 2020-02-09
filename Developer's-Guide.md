@@ -8,14 +8,14 @@
 
 ### Clone the `website` repository
 
-- Create a directory to store your work - for example "WORK".
-- Open a terminal and go to the "WORK" directory.
-- Run `git clone https://github.com/oaktown4h/website.git` (you can use git ssh if you know how to)
+- create a directory to store your work - for example "WORK".
+- open a terminal and go to the "WORK" directory.
+- run `git clone https://github.com/oaktown4h/website.git` (you can use git ssh if you know how to)
 
 ## Run the sample site
 
-- Change directory into website/oaktown_v1
-- Run `hugo serve`
-- In your browser `http://localhost:1313/`
+- in your terminal - change directory into website/oaktown_v1
+- run `hugo serve`
+- in your browser `http://localhost:1313/`
 
 
