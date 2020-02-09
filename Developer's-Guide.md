@@ -1,8 +1,21 @@
 
 ## Set up your computer
 
+### Prerequisites
+
 - install `git`: https://git-scm.com/downloads
 - install `hugo`: https://gohugo.io/getting-started/installing
 
+### Clone the `website` repository
+
+- Create a directory to store your work - for example "WORK".
+- Open a terminal and go to the "WORK" directory.
+- `git clone https://github.com/oaktown4h/website.git` (you can use git ssh if you know how to)
+
+## Run the sample site
+
+- Change directory into website/oaktown_v1
+- Run `hugo serve`
+- In your browser `http://localhost:1313/`
 
 
