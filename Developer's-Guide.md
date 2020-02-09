@@ -10,7 +10,11 @@
 
 - create a directory to store your work - for example "WORK".
 - open a terminal and go to the "WORK" directory.
-- run `git clone https://github.com/oaktown4h/website.git` (you can use git ssh if you know how to)
+- run 
+  ```
+  git clone https://github.com/oaktown4h/website.git   # you can use git ssh if you know how to
+  git submodule update --init
+  ```
 
 ## Run the sample site
 
