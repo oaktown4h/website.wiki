@@ -13,6 +13,7 @@
 - run 
   ```
   git clone https://github.com/oaktown4h/website.git   # you can use git ssh if you know how to
+  cd website
   git submodule update --init
   ```
 
