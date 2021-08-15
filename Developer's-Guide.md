@@ -19,7 +19,7 @@
 
 ## Run the sample site
 
-- in your terminal - change directory into website/oaktown_v1
+- in your terminal - change directory into `website/`
 - run `hugo serve`
 - in your browser `http://localhost:1313/`
 
